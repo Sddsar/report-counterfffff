@@ -1,0 +1,8 @@
+name = "report-counterfffff"
+compatibility_date = "2026-12-21"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "saasbulochka"
+database_id = "8eb0d415-3c1b-4be0-9287-fa974a4cce24"
